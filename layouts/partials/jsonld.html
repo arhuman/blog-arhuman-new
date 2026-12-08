@@ -17,10 +17,12 @@
 {{- $social := .Site.Params.widgets.social }}
 {{- $person := dict
 	"@type" "Person"
+	"@id" "https://www.doolta.com/#arnaud-assad"
 	"name" .Site.Params.Author.name
 	"url" (printf "%sabout/" .Site.BaseURL)
 	"image" (.Site.Params.Author.avatar | absURL)
 	"sameAs" (slice (printf "https://github.com/%s" $social.github) (printf "https://www.linkedin.com/in/%s" $social.linkedin))
+	"worksFor" (dict "@type" "Organization" "@id" "https://www.doolta.com/#organization" "name" "Doolta" "url" "https://www.doolta.com/")
 }}
 {{- $data := dict
 	"@context" "https://schema.org"
