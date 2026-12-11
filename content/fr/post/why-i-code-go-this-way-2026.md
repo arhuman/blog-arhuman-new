@@ -12,7 +12,7 @@ En 2018, Mat Ryer écrivait un article de référence [How I write HTTP services
 
 En 2019, je présentais déjà ma manière de coder en Go dans plusieurs [présentations d’introduction au langage](/slides/talk-how_I_code_in_go/).
 
-Ce texte est une version révisée de cette présentation, nourrie par mon expérience et mes contraintes en 2026.
+Ce texte est une version révisée de cette présentation, nourrie par mon expérience et mes contraintes en 2026, en particulier sur les [projets de Doolta](https://www.doolta.com/fr/project/).
 
 Mais pourquoi revenir une fois de plus sur un sujet aussi rebattu ?
 D’abord parce que c’est une question qui revient régulièrement chez les développeurs qui commencent à utiliser Go : comment partir sur de bonnes bases ?

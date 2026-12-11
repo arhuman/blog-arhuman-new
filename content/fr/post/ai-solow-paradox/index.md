@@ -118,7 +118,7 @@ Cela ne garantit pas que l’IA suivra exactement la même trajectoire. Mais l�
 - En réservant son utilisation aux tâches pour lesquelles le coût de vérification reste inférieur au gain obtenu par la génération.
 - En capitalisant les apprentissages et en organisant mieux la recherche, la transmission et la validation des connaissances.
 
-Le prochain levier de productivité n’est plus seulement technologique. Il dépend désormais de notre capacité à réorganiser le travail autour de l’IA.
+Le prochain levier de productivité n’est plus seulement technologique. Il dépend désormais de notre capacité à réorganiser le travail autour de l’IA. C'est sur ce terrain, l'organisation plus que l'outil, que j'accompagne les équipes comme [CTO à temps partagé](https://www.doolta.com/fr/service/).
 
 
 [^1]: ["The productivity paradox of information technology"](https://dl.acm.org/doi/10.1145/163298.163309) - Brynjolfsson, Erik (1993) dans Communications of the ACM.

@@ -164,7 +164,7 @@ AI has not made me less of an *Architect*.
 It has above all forced me to become a little bit of a *Mason*: turning my plans into walls, my ideas into deliverables, my intuitions into proof.
 
 For ten years, [metacompression](https://blog.assad.fr/post/what_is_metacompression/) remained an elegant idea in my notes.
-In one weekend with AI, it became a [prototype](https://github.com/arhuman/metarc-go), an experiment, and above all [measurable results](https://github.com/arhuman/metarc-go/blob/main/docs/benchmarks.md).
+In one weekend with AI, it became a [prototype](https://github.com/arhuman/metarc-go), an experiment, and above all [measurable results](https://github.com/arhuman/metarc-go/blob/main/docs/benchmarks.md). It is now called [Metarc](https://www.doolta.com/en/project/metarc/).
 
 And that is perhaps its true power: not to produce in our place, but to reduce the distance between what we understand and what we dare to build.
 

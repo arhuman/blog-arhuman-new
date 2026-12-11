@@ -159,6 +159,7 @@ slice = make([]string, 0, len(source))
 While we're at it, complete with pod memory tuning (which were undersized to handle peaks in the first place), and add a GOMEMLIMIT at 85% of max memory.
 
 Several lessons can be drawn from this incident, but for my part I will mainly remember that this OOM is almost a textbook case: this pod was not dying from a simple memory leak. It was dying from a system that was doing too much work, for too long, with too much concurrency, to process too much useless data.
+This is exactly the kind of diagnosis, a likely cause rather than a wall of graphs, that I am trying to automate with [mAPI-ng](https://www.doolta.com/en/project/mapi-ng/).
 
 And if, as a savvy reader, you're wondering why I didn't simply use pprof to identify these problems earlier... the answer deserves an article of its own. Spoiler: the reason is not technical.
 

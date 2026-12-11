@@ -65,6 +65,6 @@ On obtient alors quelque chose d'utilisable :
 ![dllog à Info](/img/demo-dllog.gif)
 ![slog à Debug](/img/demo-debug.gif)
 
-La différence saute aux yeux : moins de bruit quand tout va bien, mais le contexte utile quand ça casse. À la clé, potentiellement moins de logs à stocker et surtout moins de temps perdu à comprendre l’incident.
+La différence saute aux yeux : moins de bruit quand tout va bien, mais le contexte utile quand ça casse. À la clé, potentiellement moins de logs à stocker et surtout moins de temps perdu à comprendre l’incident. C'est le même objectif qui guide [mAPI-ng](https://www.doolta.com/fr/project/mapi-ng/) : une cause probable plutôt qu'un mur de graphes.
 
 Cette malédiction n'était donc pas une fatalité. C'est ce que j'aime dans mon métier : il y a toujours des voies à explorer en dehors des habitudes, des quasi-certitudes et ces voies sont parfois étonnamment efficaces.

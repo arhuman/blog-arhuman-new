@@ -160,6 +160,7 @@ slice = make([]string, 0, len(source))
 Tant qu’à faire, compléter avec le tuning de la mémoire des pods (qui étaient par ailleurs sous-dimensionnés pour tenir les pics), et ajouter un GOMEMLIMIT à 85 % de la mémoire max
 
 On peut tirer plusieurs leçons de cet incident, mais pour ma part je retiendrai surtout que cet OOM est quasiment un cas d’école : ce pod ne mourait pas d’une simple fuite mémoire. Il mourait d’un système qui faisait trop de travail, trop longtemps, avec trop de concurrence, pour traiter trop de données inutiles.
+C'est précisément ce type de diagnostic, une cause probable plutôt qu'un mur de graphes, que j'essaie d'automatiser avec [mAPI-ng](https://www.doolta.com/fr/project/mapi-ng/).
 
 ## Comment diagnostiquer un pod OOMKilled : ma checklist
 

@@ -118,7 +118,7 @@ This does not guarantee that AI will follow exactly the same path. But the exper
 - By keeping its use for the tasks where the cost of verification stays lower than the gain from generation.
 - By capitalizing on what we learn and by better organizing how knowledge is searched for, passed on and validated.
 
-The next productivity lever is no longer just technological. It now depends on our ability to reorganize work around AI.
+The next productivity lever is no longer just technological. It now depends on our ability to reorganize work around AI. That is where I work with teams as a [fractional CTO](https://www.doolta.com/en/service/): on the organization more than on the tools.
 
 
 [^1]: ["The productivity paradox of information technology"](https://dl.acm.org/doi/10.1145/163298.163309) - Brynjolfsson, Erik (1993) in Communications of the ACM.

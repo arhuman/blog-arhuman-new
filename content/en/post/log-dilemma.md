@@ -65,7 +65,7 @@ The result is something usable:
 ![dllog at Info](/img/demo-dllog.gif)
 ![slog at Debug](/img/demo-debug.gif)
 
-The difference is striking: less noise when everything is fine, but the useful context when things break. The payoff: potentially fewer logs to store, and above all less time wasted understanding the incident.
+The difference is striking: less noise when everything is fine, but the useful context when things break. The payoff: potentially fewer logs to store, and above all less time wasted understanding the incident. The same goal drives [mAPI-ng](https://www.doolta.com/en/project/mapi-ng/): a likely cause rather than a wall of graphs.
 
 So this curse was not inevitable after all. That is what I love about my job: there are always paths to explore outside of habits and near-certainties, and those paths are sometimes surprisingly effective.
 

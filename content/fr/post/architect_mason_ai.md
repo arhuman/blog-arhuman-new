@@ -164,7 +164,7 @@ L’IA ne m’a pas rendu moins *Architecte*.
 Elle m’a surtout obligé à devenir un peu *Maçon* : transformer mes plans en murs, mes idées en livrables, mes intuitions en preuves.
 
 Pendant dix ans, la [metacompression](https://blog.assad.fr/post/what_is_metacompression/) est restée une idée élégante dans mes notes.  
-En un week-end avec l’IA, elle est devenue un [prototype](https://github.com/arhuman/metarc-go), une expérimentation, et surtout [des résultats mesurables](https://github.com/arhuman/metarc-go/blob/main/docs/benchmarks.md).
+En un week-end avec l’IA, elle est devenue un [prototype](https://github.com/arhuman/metarc-go), une expérimentation, et surtout [des résultats mesurables](https://github.com/arhuman/metarc-go/blob/main/docs/benchmarks.md). Elle s'appelle aujourd'hui [Metarc](https://www.doolta.com/fr/project/metarc/).
 
 Et c’est peut-être là son vrai pouvoir : non pas produire à notre place, mais réduire la distance entre ce que nous comprenons et ce que nous osons construire.
 
