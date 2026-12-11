@@ -3,7 +3,7 @@ title = "Who am I?"
 date = "2020-06-23"
 +++
 
-I'm a 52 years old French guy, father of 2 boys and a princess.
+I'm a 54 years old French guy, father of 2 boys and a princess.
 
 I'm an [entrepreneur](https://www.doolta.com) paid to solve complex problems involving computers, usually by building tools (software) or manipulating huge quantity of data, or sometimes coaching or managing people.
 On my free time I like to do the exact same things as it's my passion. (More references on my Linkedin profile)
