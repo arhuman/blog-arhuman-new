@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 310" width="720" height="310" role="img" aria-labelledby="t d">
+<title id="t">Repositories with at least one critical finding, by number of CI checks</title>
+<desc id="d">No checks: 40% of 103 repositories. 1 or 2 checks: 32% of 98. 3 or 4 checks: 23% of 129. 5 or 6 checks: 8% of 12.</desc>
+<style>text{font-family:"Open Sans",-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#1f2328}.h{font-size:18px;font-weight:700}.s{font-size:13px;fill:#5b616b}.lab{font-size:14px}.sub{font-size:12px;fill:#5b616b}.val{font-size:14px;font-weight:700}.f{font-size:11.5px;fill:#5b616b}</style>
+<rect width="720" height="310" fill="#ffffff"/>
+<text x="24" y="34" class="h">Repositories with at least one critical finding</text>
+<text x="24" y="58" class="s">By number of CI checks in place, out of the six tracked. 342 public GitHub repositories.</text>
+<line x1="220" y1="88" x2="220" y2="266" stroke="#d0d4da" stroke-width="1"/>
+<text x="208" y="108" text-anchor="end" dominant-baseline="middle" class="lab">No checks</text><text x="208" y="125" text-anchor="end" dominant-baseline="middle" class="sub">n = 103</text>
+<path d="M220 96 h332 a4 4 0 0 1 4 4 v16 a4 4 0 0 1 -4 4 h-332 z" fill="#2f5fa7"><title>No checks: 40% of 103 repositories had a critical finding</title></path>
+<text x="564" y="108" dominant-baseline="middle" class="val">40%</text>
+<text x="208" y="154" text-anchor="end" dominant-baseline="middle" class="lab">1 or 2 checks</text><text x="208" y="171" text-anchor="end" dominant-baseline="middle" class="sub">n = 98</text>
+<path d="M220 142 h264.8 a4 4 0 0 1 4 4 v16 a4 4 0 0 1 -4 4 h-264.8 z" fill="#2f5fa7"><title>1 or 2 checks: 32% of 98 repositories had a critical finding</title></path>
+<text x="496.8" y="154" dominant-baseline="middle" class="val">32%</text>
+<text x="208" y="200" text-anchor="end" dominant-baseline="middle" class="lab">3 or 4 checks</text><text x="208" y="217" text-anchor="end" dominant-baseline="middle" class="sub">n = 129</text>
+<path d="M220 188 h189.20000000000002 a4 4 0 0 1 4 4 v16 a4 4 0 0 1 -4 4 h-189.20000000000002 z" fill="#2f5fa7"><title>3 or 4 checks: 23% of 129 repositories had a critical finding</title></path>
+<text x="421.20000000000005" y="200" dominant-baseline="middle" class="val">23%</text>
+<text x="208" y="246" text-anchor="end" dominant-baseline="middle" class="lab">5 or 6 checks</text><text x="208" y="263" text-anchor="end" dominant-baseline="middle" class="sub">n = 12</text>
+<path d="M220 234 h63.2 a4 4 0 0 1 4 4 v16 a4 4 0 0 1 -4 4 h-63.2 z" fill="#2f5fa7"><title>5 or 6 checks: 8% of 12 repositories had a critical finding</title></path>
+<text x="295.2" y="246" dominant-baseline="middle" class="val">8%</text>
+<text x="24" y="294" class="f">Source: KwalitAI automated code quality audit, Nov to Dec 2026. A correlation, not a cause.</text>
+</svg>
