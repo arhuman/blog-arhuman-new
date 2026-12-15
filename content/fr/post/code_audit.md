@@ -1,8 +1,11 @@
 +++
+author = "Arnaud (Arhuman) ASSAD"
+translationKey = "code_audit"
 title = "Qualité du code : comment évaluer un dépôt"
 description = "Comment évaluer la qualité réelle d'un dépôt de code à l'ère de l'IA : maintenabilité, sûreté et fiabilité au-delà du simple \"ça fonctionne\"."
 type = "post"
 date = '2026-05-30T02:00:07+01:00'
+lastmod = "2026-12-15"
 categories = ["Article"]
 tags = ["AI", "Software Development", "Doolta"]
 +++
@@ -164,7 +167,7 @@ Ce modèle est en constante évolution. Il se nourrit de l’analyse de dépôts
 
 Certes, la complexité exponentielle de notre écosystème rend toute tentative de mesure universelle quasi sisyphéenne. Mais ne rien mesurer, c'est accepter que le code devienne une boîte noire. Je refuse cette fatalité.
 
-Votre projet fonctionne, mais personne n'ose plus y toucher ? C'est le moment de lever le doute. Envoyez-moi votre dépôt : je réaliserai un audit gratuit selon ces 6 axes. Si votre dépôt est public sur GitHub, [Kwalitai](https://www.doolta.com/fr/project/kwalitai/) vous donne déjà un premier score gratuit sur 100. Votre code m’aidera à tester le modèle sur du réel et vous repartirez avec une liste concrète de risques et d’améliorations.
+Votre projet fonctionne, mais personne n'ose plus y toucher ? C'est le moment de lever le doute. Envoyez-moi votre dépôt : je réaliserai un audit gratuit selon ces 6 axes. Si votre dépôt est public sur GitHub, [Kwalitai](https://kwalitai.com) vous donne déjà un premier score gratuit sur 100. Votre code m’aidera à tester le modèle sur du réel et vous repartirez avec une liste concrète de risques et d’améliorations.
 
 
 [^1]: Les modèles et référentiels existants ne mesurent pas tous la même chose : DORA vise la performance de delivery, CMMI la maturité du processus, CVSS la sévérité des vulnérabilités, tandis que SQuaRE, CISQ, McCall ou FURPS+ proposent des grilles plus directement liées à la qualité logicielle.

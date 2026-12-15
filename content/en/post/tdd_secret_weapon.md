@@ -177,4 +177,4 @@ The code coverage percentage keeps rising, reinforcing that feeling of confidenc
 
 Even those who suffer from impostor syndrome, and they are numerous among the coders I have met, see in it not an absolute indication of their talent (that would be too easy...) but the certainty and the comfort of watching their code quality rise toward the levels they imagine to be the norm.
 
-Years later, this psychological dimension of development remains at the heart of my thinking: [What if your technical debt was not a technical problem?](/post/what-if-tech-is-not-the-answer/) (in French) and [The code works. But is it any good?](/post/code_audit/) (in French) are its direct continuations.
+Years later, this psychological dimension of development remains at the heart of my thinking: [What if your technical debt was not a technical problem?](/post/what-if-tech-is-not-the-answer/) (in French) and [The code works. But is it any good?](/en/post/code_audit/) are its direct continuations.

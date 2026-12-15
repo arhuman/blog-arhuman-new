@@ -626,7 +626,7 @@ Of course, `jj` is not perfect. It is younger than `git`, its ecosystem is small
 
 Because if Git is convenient when you make no mistakes, Jujutsu shines when you do.
 
-To see this workflow in context: [my way of coding in Go in 2026](/post/why-i-code-go-this-way-2026/) (in French) applies it daily, and [The code works. But is it any good?](/post/code_audit/) (in French) extends the reflection on why atomic, readable commits matter.
+To see this workflow in context: [my way of coding in Go in 2026](/post/why-i-code-go-this-way-2026/) (in French) applies it daily, and [The code works. But is it any good?](/en/post/code_audit/) extends the reflection on why atomic, readable commits matter.
 
 [^1]: This article is a rewrite of a presentation, a bit too sketchy for my taste, given to my colleagues at EPFL.
 
