@@ -5,7 +5,7 @@ description = "One new language per year, and 2018 is Go: clean syntax, mature t
 title = "2018, a new year to Go"
 linktitle = "2018_a_new_year_to_go"
 type = "post"
-tags = ["Golang", "learning", "Programming"]
+tags = ["Golang", "learning", "Software Development"]
 categories = ["Article"]
 aliases = ["/2018/01/2018-new-year-to-go.html"]
 +++

@@ -24,6 +24,20 @@
 /fr/blog/learning_rust_in_2022    /post/learning_rust_in_2022/         301
 /fr/blog/tdd_secret_weapon        /post/tdd_secret_weapon/             301
 
+# --- Tags merged on 2026-12-15: programming, development, développement -> software-development; tests -> test
+/en/tags/programming              /en/tags/software-development/       301
+/en/tags/programming/*            /en/tags/software-development/       301
+/en/tags/development              /en/tags/software-development/       301
+/en/tags/development/*            /en/tags/software-development/       301
+/en/tags/tests                    /en/tags/test/                       301
+/en/tags/tests/*                  /en/tags/test/                       301
+/tags/programming                 /tags/software-development/          301
+/tags/programming/*               /tags/software-development/          301
+/tags/d%C3%A9veloppement          /tags/software-development/          301
+/tags/d%C3%A9veloppement/*        /tags/software-development/          301
+/tags/tests                       /tags/test/                          301
+/tags/tests/*                     /tags/test/                          301
+
 # --- Old English section and taxonomy roots
 /blog/page/*                     /en/post/                             301
 /blog                            /en/post/                             301

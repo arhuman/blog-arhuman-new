@@ -2,7 +2,7 @@
 title = "De retour sur ce blog"
 description = "Après quatre ans de silence, une pandémie et un déménagement en Thaïlande, je reprends la publication sur ce blog."
 categories = ["News"]
-tags = ["Golang", "Programming"]
+tags = ["Golang", "Software Development"]
 thumbnail = "img/Go_book.jpg"
 type = "post"
 date = "2024-11-21"

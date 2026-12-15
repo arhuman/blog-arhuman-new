@@ -2,7 +2,7 @@
 title = "Generics en Go : pourquoi je les aime"
 description = "Pourquoi j'aime les generics de Go : simples et cohérents avec la philosophie du langage, à la lecture des drafts de Taylor et Griesemer."
 categories = ["News"]
-tags = ["Golang", "Programming", "Generics"]
+tags = ["Golang", "Software Development", "Generics"]
 thumbnail = "img/Go_book.jpg"
 type = "post"
 date = "2020-07-31"

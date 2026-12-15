@@ -4,7 +4,7 @@ description = "Comment évaluer la qualité réelle d'un dépôt de code à l'è
 type = "post"
 date = '2026-05-30T02:00:07+01:00'
 categories = ["Article"]
-tags = ["AI", "Programming", "Doolta"]
+tags = ["AI", "Software Development", "Doolta"]
 +++
 
 > **À chaque problème complexe correspond une solution claire, simple… et fausse.**  

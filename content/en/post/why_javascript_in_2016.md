@@ -5,7 +5,7 @@ description = "Why I picked JavaScript as my language of the year in 2016: ubiqu
 title = "Why JavaScript in 2016?"
 linktitle = "why_javascript_in_2016"
 type = "post"
-tags = ["JavaScript", "Programming", "learning"]
+tags = ["JavaScript", "Software Development", "learning"]
 categories = ["Article"]
 aliases = ["/2016/05/why-javascript-in-2016.html"]
 +++

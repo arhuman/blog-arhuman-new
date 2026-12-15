@@ -8,7 +8,7 @@ thumbnail = "img/ferenc-almasi-EWLHA4T-mso-unsplash.jpg"
 linktitle = "L'avantage ignoré du TDD"
 title = "TDD : pourquoi écrire les tests en premier"
 type = "post"
-tags = ["TDD", "test driven development", "test", "tests", "développement"]
+tags = ["TDD", "test driven development", "Test", "Software Development"]
 categories = ["Article"]
 draft = false
 

@@ -5,7 +5,7 @@ type = "post"
 date = '2026-04-05T02:38:37+01:00'
 lastmod = '2026-09-08T12:00:00+07:00'
 categories = ["Article"]
-tags = ["jj", "Programming", "git", "Doolta"]
+tags = ["jj", "Software Development", "git", "Doolta"]
 translationKey = "jj_has_better_legs"
 +++
 

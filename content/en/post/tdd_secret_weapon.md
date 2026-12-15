@@ -8,7 +8,7 @@ thumbnail = "img/ferenc-almasi-EWLHA4T-mso-unsplash.jpg"
 linktitle = "TDD's Ignored Advantage"
 title = "TDD: Why Write the Tests First?"
 type = "post"
-tags = ["TDD", "test driven development", "test", "tests", "development"]
+tags = ["TDD", "test driven development", "Test", "Software Development"]
 categories = ["Article"]
 draft = false
 

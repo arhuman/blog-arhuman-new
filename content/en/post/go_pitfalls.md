@@ -2,7 +2,7 @@
 title = "Golang pitfalls"
 description = "Common Go pitfalls: pass-by-value surprises, misuse of := and embedded structs used as inheritance."
 categories = ["News"]
-tags = ["Golang", "Programming"]
+tags = ["Golang", "Software Development"]
 thumbnail = "img/Go_book.jpg"
 type = "post"
 date = "2023-05-29"

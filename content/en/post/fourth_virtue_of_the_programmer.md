@@ -5,7 +5,7 @@ description = "Larry Wall named laziness, impatience and hubris. The fourth virt
 title = "Consistency, the Fourth Virtue of the Programmer"
 linktitle = "fourth_virtue_of_the_programmer"
 type = "post"
-tags = ["Programming", "Productivity", "Perl"]
+tags = ["Software Development", "Productivity", "Perl"]
 categories = ["Article"]
 aliases = ["/2018/07/the-fourth-virtue-of-programmer.html"]
 +++
