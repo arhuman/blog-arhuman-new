@@ -21,7 +21,7 @@
 	{{- end }}
 	{{- .Store.Set "pageNumber" $pageNumber }}
 	{{- /* Google shows about 60 characters: inner pages get a short suffix so the page title keeps the room. */}}
-	<title>{{ block "title" . }}{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ with .Title }}{{ . }} | {{ end }}{{ .Site.Params.titleSuffix | default .Site.Title }}{{ end }}{{ if gt (.Store.Get "pageNumber") 1 }} - Page {{ .Store.Get "pageNumber" }}{{ end }}{{ end }}</title>
+	<title>{{ block "title" . }}{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ with .Params.seotitle | default .Title }}{{ . }} | {{ end }}{{ .Site.Params.titleSuffix | default .Site.Title }}{{ end }}{{ if gt (.Store.Get "pageNumber") 1 }} - Page {{ .Store.Get "pageNumber" }}{{ end }}{{ end }}</title>
 	<script>(function(d,e){d[e]=d[e].replace("no-js","js");})(document.documentElement,"className");</script>
 	{{- $desc := .Description }}
 	{{- if not $desc }}
