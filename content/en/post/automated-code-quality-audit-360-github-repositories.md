@@ -6,7 +6,7 @@ title = "I Ran an Automated Code Quality Audit on 360 GitHub Repositories. Here'
 linktitle = "Automated Code Quality Audit of 360 GitHub Repos"
 description = "An automated code quality review of 360 public GitHub repositories: 9,782 findings, where sign-in and billing break, why missing timeouts top the list, and which CI checks go with fewer critical bugs."
 type = "post"
-tags = ["code quality", "code audit", "automated code review", "security", "GitHub", "CI"]
+tags = ["code quality", "code audit", "automated code review", "security", "GitHub", "CI", "Software Development", "AI", "test"]
 categories = ["Article"]
 draft = false
 +++
