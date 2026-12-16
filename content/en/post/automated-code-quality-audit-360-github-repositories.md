@@ -1,6 +1,7 @@
 +++
 author = "Arnaud (Arhuman) ASSAD"
 date = "2026-12-15"
+lastmod = "2026-12-16"
 translationKey = "automated_code_quality_audit_360_repos"
 title = "I Ran an Automated Code Quality Audit on 360 GitHub Repositories. Here's What I'd Fix First."
 linktitle = "Automated Code Quality Audit of 360 GitHub Repos"
@@ -32,6 +33,7 @@ The question I kept asking while reading the reports was not "what is wrong most
 **In this article:**
 
 - [The most common code quality issues](#most-common)
+- [The most common code quality issues by programming language](#languages)
 - [What causes the most critical security vulnerabilities](#fix-first)
 - [The most common billing bugs](#billing)
 - [Why HTTP calls need a timeout](#timeouts)
@@ -55,6 +57,36 @@ The question I kept asking while reading the reports was not "what is wrong most
 | A quality check that is missing or not wired into CI | 512 | |
 
 Two patterns from this list deserve their own sections, because they are where an incident costs money: sign-in and billing.
+
+## What are the most common code quality issues by programming language? {#languages}
+
+**Short answer: mostly not. The same problems top the list in every language, with one exception: outbound calls with no timeout are mainly a TypeScript and JavaScript finding.**
+
+Share of repositories with each finding, by the repository's main language on GitHub:
+
+| Finding | TypeScript / JavaScript | Go | Python | Rust | Other |
+|---|---|---|---|---|---|
+| Business logic that contradicts its own spec or docs | 90% | 84% | 85% | 87% | 92% |
+| Dead code, unused exports or dependencies | 89% | 75% | 74% | 59% | 65% |
+| Outbound call with no timeout or deadline | 84% | 45% | 32% | 49% | 43% |
+| A quality check that is missing or not wired into CI | 73% | 78% | 91% | 82% | 78% |
+| Supply chain: unpinned GitHub Actions, missing lockfiles, ad hoc installs | 67% | 75% | 81% | 69% | 80% |
+| Performance design | 35% | 29% | 45% | 51% | 63% |
+| Repositories | 162 | 51 | 47 | 39 | 60 |
+
+- **Timeouts are a JavaScript habit.** In TypeScript and JavaScript repositories, 1,115 of the 1,132 calls with no timeout are `fetch` calls with no abort signal, which Node.js lets wait up to five minutes ([see below](#timeouts)). In Go, where most I/O takes a `context.Context`, fewer than half the repositories have one.
+- **Python repositories check the least in CI.** 91% have a quality check that is missing, failing or never run, the highest share of the five groups.
+- **Business logic that contradicts its own documentation is everywhere**, between 84% and 92% whatever the language: no compiler or linter catches a rule the code was supposed to follow.
+
+Critical findings by language, counted on the latest version of the review engine only (1.47 and later), so that every repository is judged by the same rules:
+
+| | TypeScript / JavaScript | Go | Python | Rust | Other |
+|---|---|---|---|---|---|
+| Repositories reviewed with this version | 74 | 24 | 20 | 20 | 35 |
+| At least one critical finding | 18% | 33% | 20% | 25% | 14% |
+| High or critical findings per repository | 6.0 | 8.8 | 4.7 | 4.6 | 4.3 |
+
+Go comes out highest, but on 24 repositories, so read it as a signal rather than a ranking. Two limits apply to the whole section: a repository counts under its main language only (a Python backend with a TypeScript front end counts as Python), and the static tools differ by language, so part of a gap between two languages can come from what each tool detects. Code complexity is left out of this comparison, because it was not measured the same way in every language during the study.
 
 ## What causes the most critical security vulnerabilities? {#fix-first}
 
@@ -171,5 +203,6 @@ These are the three questions I'd ask first in any codebase handover.
 - **The review.** KwalitAI is an automated review that combines static tools with a language model reading the code. It grades six axes from 1 to 10; [the method page](https://kwalitai.com/method) describes the grading. The review engine improved during the period (versions 1.24 to 1.48); finer comparisons, such as by repository age, use only the latest versions.
 - **Correlation, not causation.** Teams that run security scanners probably also take care of everything else. The scanner group (27 repositories) and the five-or-six-checks group (12) are small.
 - **Data availability.** Some figures cover fewer than 360 repositories: CI metadata could not be read for every repository, 7 repositories were deleted or made private after review, and check coverage could not be measured everywhere. Each table gives its n.
+- **Per-language counts.** They cover 359 repositories: the first version counted one private repository by mistake and merged two others.
 - **Detectability** ("a tool could have caught it") is a classification made by the review, not a measurement of how each tool performs.
 - **Disclosure.** Serious security findings were reported privately to maintainers: 171 reports sent, 18 advisories published, 1 CVE, 54 credits accepted. No repository is named here unless its fix is public. The fixes are listed on [the credits page](https://kwalitai.com/credits).
